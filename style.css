@@ -1,0 +1,471 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(
+        135deg,
+        #502314,
+        #8b4513,
+        #ff8731
+    );
+
+    min-height:100vh;
+}
+
+/* NAVBAR */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#502314;
+    padding:15px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:#ffb700;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+@media(max-width:768px){
+    .nav-links{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ffb700;
+}
+
+/* HERO SECTION */
+
+.hero{
+    height:90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.5),
+    rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero-content h1{
+    color:white;
+    font-size:65px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    color:white;
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#ff8731;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#e66b10;
+}
+
+/* PAGE HEADER */
+
+.page-header{
+    text-align:center;
+    padding:80px 20px;
+    background:#ffede0;
+}
+
+.page-header h1{
+    font-size:50px;
+    color:#502314;
+}
+
+.page-header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* POPULAR BURGERS */
+
+.popular,
+.menu-section{
+    padding:70px 8%;
+}
+
+.popular h2,
+.menu-section h2{
+    text-align:center;
+    font-size:40px;
+    color:#502314;
+    margin-bottom:40px;
+}
+
+.burger-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+
+
+
+
+.burger-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.burger-card h3{
+    text-align:center;
+    margin-top:15px;
+    color:#502314;
+}
+
+.burger-card p{
+    text-align:center;
+    margin:10px 0;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.burger-card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#ff8731;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.burger-card button:hover{
+    background:#e66b10;
+}
+
+/* ABOUT */
+
+.about{
+    padding:80px 8%;
+    background:#fff;
+}
+
+.about h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#502314;
+    font-size:40px;
+}
+
+.about-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+
+.feature h3{
+    margin:15px 0;
+}
+
+/* OFFERS */
+
+.offers-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+    padding:70px 8%;
+}
+
+
+.offer-card h2{
+    color:#502314;
+    margin-bottom:15px;
+}
+
+.offer-date{
+    display:inline-block;
+    margin-top:15px;
+    background:#ff8731;
+    color:white;
+    padding:8px 15px;
+    border-radius:8px;
+}
+
+.offer-banner{
+    text-align:center;
+    padding:80px 20px;
+    background:#502314;
+    color:white;
+}
+
+/* STORES */
+
+.stores-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    padding:70px 8%;
+}
+
+
+
+.store-card h2{
+    color:#502314;
+    margin-bottom:15px;
+}
+
+.open-status{
+    color:green;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* CONTACT */
+
+.contact-container{
+    padding:70px 8%;
+    display:flex;
+    justify-content:center;
+}
+
+.contact-form{
+    width:100%;
+    max-width:600px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.contact-info{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:50px 8%;
+}
+
+.info-box{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+}
+
+/* LOGIN */
+
+.login-section{
+    min-height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.login-box{
+    width:100%;
+    max-width:450px;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.login-box h1{
+    text-align:center;
+    color:#502314;
+    margin-bottom:25px;
+}
+
+.login-box input{
+    width:100%;
+    padding:15px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#502314;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+footer h3{
+    margin-bottom:10px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero-content h1{
+        font-size:40px;
+    }
+
+    .page-header h1{
+        font-size:35px;
+    }
+
+}
+/* Animated Glass Card Style */
+
+.burger-card,
+.offer-card,
+.store-card,
+.feature{
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    transition: 0.4s ease;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    position: relative;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* Hover Animation */
+
+.burger-card:hover,
+.offer-card:hover,
+.store-card:hover,
+.feature:hover{
+
+    transform: translateY(-10px);
+
+    box-shadow: 0 15px 30px rgba(56,189,248,0.3);
+
+    border-color: rgba(56,189,248,0.5);
+}
+
+/* Shine Effect */
+
+.burger-card::before,
+.offer-card::before,
+.store-card::before,
+.feature::before{
+
+    content: "";
+
+    position: absolute;
+
+    top: -100%;
+
+    left: -100%;
+
+    width: 200%;
+
+    height: 200%;
+
+    background: linear-gradient(
+        45deg,
+        transparent,
+        rgba(255,255,255,0.15),
+        transparent
+    );
+
+    transform: rotate(45deg);
+
+    transition: 0.8s;
+}
+
+.burger-card:hover::before,
+.offer-card:hover::before,
+.store-card:hover::before,
+.feature:hover::before{
+
+    top: 100%;
+    left: 100%;
+}
+
+/* Floating Animation */
+
+@keyframes floatCard{
+
+    0%{
+        transform: translateY(0px);
+    }
+
+    50%{
+        transform: translateY(-5px);
+    }
+
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+.burger-card,
+.offer-card,
+.store-card{
+
+    animation: floatCard 3s ease-in-out infinite;
+}
